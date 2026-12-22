@@ -17,6 +17,17 @@ An optional AI agent helps you review sample assignments and interpret results. 
 
 ## Tools I use
 
+### Structural biology
+
+For [Liang et al., *JACS* (2025)](https://doi.org/10.1021/jacs.5c12360), I worked on protein structure modeling, docking and molecular dynamics simulations.
+
+- **Modeling and validation** · SWISS-MODEL, AlphaFold structures, PROCHECK
+- **Protein–protein docking** · HDOCK
+- **Molecular dynamics** · CHARMM-GUI for system setup, GROMACS for simulations
+- **Molecular visualization** · PyMOL, UCSF ChimeraX
+
+### Data analysis and software
+
 - **Data analysis** · Python, R, pandas, SciPy, limma
 - **Machine learning** · scikit-learn, XGBoost, TabPFN
 - **Application development** · FastAPI, React, LangGraph, SQLite
