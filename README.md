@@ -1,100 +1,28 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=3776AB&height=200&section=header&text=WELCOME+TO+MY+HOMEPAGE&fontSize=40&animation=fadeIn&fontAlignY=35" alt="Header render" />
-</div>
-<br>
+![Haoru Song · Chemical proteomics and scientific software](assets/profile.svg)
 
-<div align="center">
-  <img align="right" width="150" src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" alt="Coding GIF">
-  
-  <h1>Hi there, I'm Haoru Song (宋昊儒) 👋</h1>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3776AB&vCenter=true&width=500&lines=Proteomics+Researcher+%26+Developer;Architect+of+Chat-RefinedTPP+Platform;Bridging+AI+Agents+and+Wet+Lab+Data" alt="Typing SVG" />
-  </a>
-  
-  <p align="left">
-    🚀 Focused on building AI-driven platforms for Thermal Proteome Profiling (TPP) data processing and analysis.
-    <br><br>
-    🔬 Exploring automated workflows to enhance the depth of TPP technology in target deconvolution.
-  </p>
-</div>
-<br>
+**[Academic homepage](https://songhaoru-max.github.io/)** · [Publications](https://songhaoru-max.github.io/#-publications--manuscripts) · [ORCID](https://orcid.org/0009-0007-5165-5858)
 
-### 🚀 Current Focus: Chat-RefinedTPP Platform
-Currently leading the development of **Chat-RefinedTPP Platform**.
+👋 I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at **Fudan University** in Shanghai. I use thermal proteome profiling to study how molecular interactions affect protein stability. I also write software to analyze the data I collect in the lab.
 
-(An AI Agent–driven processing and analysis platform for raw TMT-based Refined-TPP quantitative data)
+## Chat-RefinedTPP
 
-* [**Website Address**](https://songhaoru-max.github.io/Refined-TPP_Chat_Platform/)
-* [**Personal Repository**](https://github.com/SongHaoru-max/Refined-TPP_Chat_Platform)
-<br>
+I’m the principal developer and maintainer of **Chat-RefinedTPP**, a local workspace for analyzing TMT-based [Refined-TPP](https://doi.org/10.1021/jacs.5c08065) data.
 
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,r,vscode,linux,git,github&theme=dark" alt="My Skills" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Spyder_IDE-FF0000?style=flat-square&logo=spyder%20ide&logoColor=white" alt="Spyder" />
-</p>
-<br>
+- **[Protein analysis (P2)](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/ARCHITECTURE.md#p2-stages)** · Which proteins show a thermal shift after treatment?
+- **[N-glycosite analysis (G2)](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/ARCHITECTURE.md#g2-stages)** · Does an N-glycosite group shift with its matched protein?
 
-<h3 align="center">📈 GitHub Stats</h3>
-<div align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=SongHaoru-max&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SongHaoru-max&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_seconds=86400" alt="Top Languages" />
-</div>
-<br>
+An optional AI agent helps you review sample assignments and interpret results. Both workflows run quality control and statistical analysis locally.
 
-<h3 align="center">🐍 Contribution Activity</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SongHaoru-max/SongHaoru-max/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-<br>
+**[Watch the 89-second demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4)** · [Website](https://chat-refinedtpp.com/) · [Documentation](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [Repository](https://github.com/SongHaoru-max/Chat-RefinedTPP)
 
-<div align="center">
-  <a href="https://songhaoru-max.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Academic%20Homepage-Explore%20My%20Research-FF69B4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Academic Homepage" />
-  </a>
-</div>
-<br>
+## Tools I use
 
-<div align="center">
-  <a href="https://github.com/SongHaoru-max/Refined-TPP_Chat_Platform">
-    <img src="https://img.shields.io/badge/Project-Chat--RefinedTPP-00D2FF?style=flat-square&logo=github" />
-  </a>
-  
-  <a href="https://www.fudan.edu.cn/en/">
-    <img src="https://img.shields.io/badge/Affiliation-Fudan%20University-FF4B2B?style=flat-square&logo=academia" />
-  </a>
+- **Data analysis** · Python, R, pandas, SciPy, limma
+- **Machine learning** · scikit-learn, XGBoost, TabPFN
+- **Application development** · FastAPI, React, LangGraph, SQLite
+- **Development environment** · Git, GitHub Actions, Linux, WSL
 
-  <a href="https://songhaoru-max.github.io/">
-    <img src="https://img.shields.io/badge/Focus-Thermal%20Proteome%20Profile-green?style=flat-square&logo=target" />
-  </a>
-</div>
-<br>
-
-<p align="center">
-  <img src="https://count.getloli.com/get/@SongHaoru-max?theme=minecraft">
-</p>
-
-<div align="center">
-  <i>More analytical tools and data pipelines are continuously being deployed...</i>
-</div>
-
-
-<!--
-**SongHaoru-max/SongHaoru-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SongHaoru-max/SongHaoru-max/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="A pixel snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/SongHaoru-max/SongHaoru-max/output/github-contribution-grid-snake.svg">
+</picture>

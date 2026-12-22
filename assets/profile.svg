@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 234" width="1080" height="234" role="img" aria-labelledby="title desc">
+  <title id="title">Haoru Song</title>
+  <desc id="desc">Chemical proteomics and scientific software. Two illustrative melting curves above a mass spectrum.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" x2="1" y1="0" y2=".25">
+      <stop stop-color="#081e41"/>
+      <stop offset=".58" stop-color="#103a74"/>
+      <stop offset="1" stop-color="#0f5381"/>
+    </linearGradient>
+    <linearGradient id="peaks" x1="0" x2="1">
+      <stop stop-color="#7ec6ff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#7ec6ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#6eeadf" stop-opacity=".8"/>
+    </linearGradient>
+    <clipPath id="typing">
+      <rect class="reveal" width="570" height="46"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .reveal { animation: type 1.65s steps(41, end); }
+      }
+      @keyframes type { from { width: 0px; } to { width: 570px; } }
+    </style>
+  </defs>
+  <rect width="1080" height="234" rx="18" fill="url(#blue)"/>
+  <g transform="translate(47 0)">
+    <text x="0" y="118" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="76" letter-spacing="-2">Haoru Song</text>
+    <g transform="translate(3 137)" clip-path="url(#typing)">
+      <text y="29" fill="#a3f1eb" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" textLength="555" lengthAdjust="spacingAndGlyphs">Chemical proteomics + scientific software</text>
+    </g>
+  </g>
+
+  <!-- Schematic profiles only, with no experimental values. -->
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#bbddff" opacity=".17" stroke-dasharray="2 7"
+          d="M659 42H1033 M659 94H1033 M659 146H1033 M659 198H1033
+             M694 28V207 M766 28V207 M838 28V207 M910 28V207 M982 28V207"/>
+    <path stroke="url(#peaks)" stroke-width="3"
+          d="M578 198v-7 M592 198v-14 M610 198v-6 M621 198v-20 M639 198v-11 M647 198v-34
+             M654 198v-20 M661 198v-8 M676 198v-23 M691 198v-11 M706 198v-42 M713 198v-19
+             M724 198v-7 M735 198v-16 M752 198v-74 M760 198v-50 M768 198v-23 M778 198v-10
+             M797 198v-23 M805 198v-11 M820 198v-41 M828 198v-26 M836 198v-12 M851 198v-20
+             M867 198v-7 M882 198v-27 M890 198v-17 M902 198v-7 M918 198v-17 M929 198v-10
+             M946 198v-25 M954 198v-17 M962 198v-6 M981 198v-10 M999 198v-22 M1007 198v-13
+             M1021 198v-8 M1033 198v-17"/>
+    <path d="M659 42C748 42 769 44 805 94S861 146 955 146" stroke="#7eb5ff" stroke-width="4"/>
+    <path d="M731 42C820 42 841 44 877 94S933 146 1027 146" stroke="#75f1d9" stroke-width="4"/>
+    <path d="M819 94H863m-7-6 7 6-7 6" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g stroke="#113c74" stroke-width="2.5">
+    <circle cx="805" cy="94" r="7" fill="#a8cfff"/>
+    <circle cx="877" cy="94" r="7" fill="#75f1d9"/>
+  </g>
+</svg>
