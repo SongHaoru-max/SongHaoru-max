@@ -9,11 +9,11 @@
 I’m the principal developer and maintainer of **Chat-RefinedTPP**, a local workspace for analyzing TMT-based [Refined-TPP](https://doi.org/10.1021/jacs.5c08065) data.
 
 - **[Protein analysis (P2)](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/ARCHITECTURE.md#p2-stages)** · Which proteins show a thermal shift after treatment?
-- **[N-glycosite analysis (G2)](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/ARCHITECTURE.md#g2-stages)** · Does an N-glycosite group shift with its matched protein?
+- **[N-glycosite analysis (G2)](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/ARCHITECTURE.md#g2-stages)** · Does an N-glycosite group have a higher normalized Rm than its matched protein?
 
-An optional AI agent helps you review sample assignments and interpret results. Both workflows run quality control and statistical analysis locally.
+Both workflows run locally. Search PubMed by protein in P2 or by candidate site in G2, inspect sites in 3D and write a report with optional AI assistance.
 
-**[Watch the 89-second demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4)** · [Website](https://chat-refinedtpp.com/) · [Documentation](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [Repository](https://github.com/SongHaoru-max/Chat-RefinedTPP)
+**[Download v1.0.0](https://github.com/SongHaoru-max/Chat-RefinedTPP/releases/tag/v1.0.0)** · [Launch film](https://chat-refinedtpp.com/#film) · [Original demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4) · [Website](https://chat-refinedtpp.com/) · [Docs](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [Repository](https://github.com/SongHaoru-max/Chat-RefinedTPP)
 
 ## Tools I use
 
