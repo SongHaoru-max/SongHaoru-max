@@ -15,6 +15,8 @@ Both workflows run locally. Search PubMed by protein in P2 or by candidate site 
 
 **[Download v1.0.0](https://github.com/SongHaoru-max/Chat-RefinedTPP/releases/tag/v1.0.0)** · [Launch film](https://chat-refinedtpp.com/#film) · [Original demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4) · [Website](https://chat-refinedtpp.com/) · [Docs](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [Repository](https://github.com/SongHaoru-max/Chat-RefinedTPP)
 
+**Software citation** · Song, H. (2026). *Chat-RefinedTPP* (Version 1.0.0) [Computer software]. Zenodo. [10.5281/zenodo.25618161](https://doi.org/10.5281/zenodo.25618161)
+
 ## Tools I use
 
 ### Structural biology
