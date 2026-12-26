@@ -1,6 +1,6 @@
 ![Haoru Song · Chemical proteomics and scientific software](assets/profile.svg)
 
-**[Academic homepage](https://songhaoru-max.github.io/)** · [Publications](https://songhaoru-max.github.io/#-publications--manuscripts) · [ORCID](https://orcid.org/0009-0007-5165-5858)
+**[Academic homepage](https://songhaoru-max.github.io/)** · [Publications](https://songhaoru-max.github.io/#-publications--manuscripts) · [ORCID](https://orcid.org/0009-0007-5165-5858) · [LinkedIn](https://www.linkedin.com/in/haoru-song/)
 
 👋 I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at **Fudan University** in Shanghai. I use thermal proteome profiling to study how molecular interactions affect protein stability. I also write software to analyze the data I collect in the lab.
 
